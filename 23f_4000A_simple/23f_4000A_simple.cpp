@@ -137,6 +137,4 @@ int main()
 	cout << (elerheto_e("601", "666", graf, fak) ? "igen" : "nem") << endl;
 
 
-
-
 }
